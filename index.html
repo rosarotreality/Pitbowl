@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Pitbowl Relaunch</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Pitbowl Superfood Café in Sonthofen: frische Bowls, Build your Bowl und Catering im Allgäu.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="start-oben">
+
+<header class="nav"><div>
+  <a class="marke" href="#start" aria-label="Pitbowl, zur Startseite"><span class="wm"></span><small>Mo bis Fr<br>11 bis 17 Uhr</small></a>
+  <nav class="menu" id="menu" aria-label="Hauptmenü">
+    <a href="#menue">Menü</a>
+    <a href="#catering">Catering</a>
+    <a href="#ueber-uns">Über uns</a>
+    <a href="#kontakt">Kontakt</a>
+    <a class="btn hell" href="#build-your-bowl">Build your Bowl</a>
+  </nav>
+  <a class="korb" href="#warenkorb" aria-label="Warenkorb"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2 3h3l2.6 12h11L21 7H6"/></svg><b id="anzahl" hidden></b></a>
+  <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+
+<main>
+
+<!-- START -->
+<div data-view="start">
+  <section class="hero gruen"><div>
+    <span class="wm" id="gross" role="img" aria-label="Pitbowl"></span>
+    <div class="txt">
+      <h1>grab a bowl, fuel your soul</h1>
+      <p class="lead">Frische Bowls mitten in Sonthofen. Such dir eine aus oder bau dir genau die, auf die du Lust hast.</p>
+      <div class="btns">
+        <a class="btn" href="#build-your-bowl">Build your Bowl</a>
+        <a class="btn linie" href="#menue">Zum Menü</a>
+      </div>
+    </div>
+    <img class="bowl" src="img/bowl-chicken.webp" width="616" height="521" alt="Chicken Bowl mit Avocado, Cashews und Sesam">
+  </div></section>
+
+  <section class="band creme">
+    <div class="kopf"><h2>Unser Menü</h2><a class="btn" href="#menue">Alle ansehen</a></div>
+    <div class="bowls" id="start-bowls"></div>
+  </section>
+
+  <section class="band gruen"><div class="zwei">
+    <div>
+      <h2>Bau dir deine Bowl</h2>
+      <p class="lead">Basis, Protein, vier Mal Mixtur, zwei Toppings und ein Dressing. Du siehst live, wie sie aussieht und was sie kostet.</p>
+      <div class="btns"><a class="btn" href="#build-your-bowl">Build your Bowl</a></div>
+    </div>
+    <div class="zutatenkranz" aria-hidden="true">
+      <span><img src="img/z-avocado.webp" alt=""></span><span><img src="img/z-falafel.webp" alt=""></span><span><img src="img/z-edamame.webp" alt=""></span><span><img src="img/z-tomate.webp" alt=""></span>
+      <span><img src="img/z-moehren.webp" alt=""></span><span><img src="img/z-schafskaese.webp" alt=""></span><span><img src="img/z-granatapfel.webp" alt=""></span><span><img src="img/z-tofu.webp" alt=""></span>
+    </div>
+  </div></section>
+
+  <section class="band creme">
+    <div class="kopf"><div><h2>Pitbowl kommt zu euch</h2><p class="lead">Geburtstag, Teamlunch oder Firmenfeier: Wir bringen die Bowls vorbei.</p></div><a class="btn" href="#catering">Zum Catering</a></div>
+    <div class="drei">
+      <figure class="bild"><img src="img/glaeser.webp" alt="Viele Gläser mit Mais, Granatapfel und Sprossen" loading="lazy"></figure>
+      <figure class="bild"><img src="img/dessert.webp" alt="Beerendesserts in Gläsern" loading="lazy"></figure>
+      <figure class="bild"><img src="img/events.webp" alt="Bunte Bowls auf einem Buffet" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="band gruen"><div class="tafeln">
+    <div class="tafel"><img class="rund" src="img/p-afterwork.webp" alt="After Work" loading="lazy"><h2>After Work</h2><p>Jeden ersten Mittwoch im Monat. Komm vorbei und läute mit uns den Feierabend ein.</p><a class="btn" href="#kontakt">So findest du uns</a></div>
+    <div class="tafel"><span class="handy"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8.2 8.2 0 1 1 8.4 19z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></span><h2>WhatsApp-Kanal</h2><p>Neue Bowls und Aktionen direkt auf dein Handy.</p><a class="btn" href="https://whatsapp.com/channel/0029VbAwJVf1noyyGpr5BE21">Kanal beitreten</a></div>
+  </div></section>
+
+  <section class="band creme">
+    <div class="google">
+      <strong>4,8</strong>
+      <div><span class="sterne" role="img" aria-label="4,8 von 5 Sternen">★★★★★</span>
+        <h2>So schmeckt’s den Leuten</h2>
+        <p class="lead">186 Bewertungen auf Google, Stand Dezember 2026.</p>
+        <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pitbowl%20Superfood%20Cafe%20Sonthofen&amp;query_place_id=ChIJSw70Qy2FnEcRClUqHoi0n60">Auf Google lesen</a></div></div>
+    </div>
+    <ul class="partner" aria-label="Unsere Partner">
+      <li><img src="img/p-hirsch.webp" alt="Der Hirschbräu" loading="lazy"></li><li><img src="img/p-haeusler.webp" alt="Häusler Frischeservice" loading="lazy"></li><li><img src="img/p-venezia.webp" alt="Venezia" loading="lazy"></li><li><img src="img/p-anjas.webp" alt="Anjas Genussvielfalt" loading="lazy"></li><li><img src="img/p-afterwork.webp" alt="After Work" loading="lazy"></li>
+    </ul>
+  </section>
+</div>
+
+<!-- MENÜ -->
+<div data-view="menue" hidden>
+  <section class="band gruen">
+    <h1>Menü</h1>
+    <div class="eigene" style="margin-top:32px"><div><h2>Lieber selber bauen?</h2><p>Basis, Protein, Mixtur, Toppings und Dressing: alles, wie du willst.</p></div><a class="btn" href="#build-your-bowl">Build your Bowl</a></div>
+    <h2 class="zwischen">Bowls</h2>
+    <div class="karten" id="karten"></div>
+    <h2 class="zwischen">Getränke</h2>
+    <div class="karten trinken" id="trinken" style="padding-top:24px;row-gap:24px"></div>
+    <p class="lead">Alle Infos zu Allergenen und Zusatzstoffen stehen in unserer <a href="https://www.pitbowl.de/documents/allergenliste.pdf">Allergenliste</a>.</p>
+  </section>
+</div>
+
+<!-- BUILD YOUR BOWL -->
+<div data-view="build-your-bowl" hidden>
+  <section class="band gruen">
+    <h1>Build your Bowl</h1>
+    <p class="lead" style="margin-bottom:32px">Tipp an, was rein soll. Nochmal tippen heißt doppelt.</p>
+    <div class="bau">
+      <div>
+        <div class="oben">
+          <div class="wahl" role="radiogroup" aria-label="Größe"><label><input type="radio" name="bgr" id="bgr-k" value="klein"><span>Klein</span></label><label><input type="radio" name="bgr" id="bgr-g" value="gross"><span>Groß</span></label></div>
+          <button class="btn linie" id="zufall" type="button">Überrasch mich</button>
+        </div>
+        <div id="gruppen"></div>
+      </div>
+      <aside class="vorschau" aria-label="Live-Vorschau">
+        <div class="vkarte">
+          <div class="schuessel" id="schuessel"></div>
+          <dl class="rechnung" id="rechnung"></dl>
+          <button class="btn" id="bau-rein" type="button">In den Warenkorb</button>
+        </div>
+        <p class="allergen vkarte"><strong>Allergene:</strong> In unserer Küche werden alle Allergene verarbeitet. Spuren können daher in allen Gerichten enthalten sein. Details stehen in der <a href="https://www.pitbowl.de/documents/allergenliste.pdf">Allergenliste</a>.</p>
+      </aside>
+    </div>
+    <div class="baubar"><span id="bar-preis"></span><button class="btn" id="bar-rein" type="button">In den Warenkorb</button></div>
+  </section>
+</div>
+
+<!-- CATERING -->
+<div data-view="catering" hidden>
+  <section class="band gruen"><div class="zwei">
+    <div>
+      <h1>Pitbowl kommt zu euch</h1>
+      <p class="lead">Ihr plant einen Geburtstag, einen Teamlunch oder eine Firmenfeier? Erzählt uns, was ihr vorhabt, und wir schauen gemeinsam, was zu euch und euren Gästen passt.</p>
+      <div class="btns"><a class="btn" href="https://www.pitbowl.de/config_catering">Konfigurator starten</a></div>
+    </div>
+    <img class="foto" style="aspect-ratio:5/4" src="img/glaeser.webp" alt="Viele Gläser mit Mais, Granatapfel und Sprossen">
+  </div></section>
+  <section class="band creme">
+    <div class="drei">
+      <figure class="bild"><img src="img/dessert.webp" alt="Beerendesserts in Gläsern" loading="lazy"><figcaption>Business-Catering</figcaption></figure>
+      <figure class="bild"><img src="img/falafelglas.webp" alt="Bowls im Glas mit Falafel und Granatapfel" loading="lazy"><figcaption>Private Feiern</figcaption></figure>
+      <figure class="bild"><img src="img/events.webp" alt="Bunte Bowls auf einem Buffet" loading="lazy"><figcaption>Große Events</figcaption></figure>
+    </div>
+  </section>
+  <section class="band gruen"><div class="zwei">
+    <img class="foto" style="aspect-ratio:3/2" src="img/team-van.webp" alt="David und Anna mit dem Pitbowl-Transporter vor den Allgäuer Bergen" loading="lazy">
+    <div>
+      <h2>Noch mitten in der Planung?</h2>
+      <p class="lead">Kein Problem. Schreibt uns einfach euren Wunschtermin und die ungefähre Personenzahl an <a href="mailto:catering@pitbowl.de">catering@pitbowl.de</a>. Ihr bekommt innerhalb von 24 Stunden eine Rückmeldung.</p>
+      <div class="btns"><a class="btn" href="https://www.pitbowl.de/config_catering">Konfigurator starten</a></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ÜBER UNS -->
+<div data-view="ueber-uns" hidden>
+  <section class="band gruen"><div class="zwei">
+    <div><h1>Das sind wir</h1><p class="lead">Hinter Pitbowl stehen David, Anna und eine Crew, die jeden Tag frisch schnippelt, brät und anrichtet.</p></div>
+    <img class="foto" style="aspect-ratio:3/2" src="img/team-van.webp" alt="David und Anna mit dem Pitbowl-Transporter vor den Allgäuer Bergen">
+  </div></section>
+  <section class="band creme">
+    <h2 style="margin-bottom:32px">Wer steht hinter der Theke?</h2>
+    <div class="tafeln">
+      <article class="steck"><img src="img/team-david.webp" alt="David"><div><h3>David</h3><dl><div><dt>Bei Pitbowl</dt><dd>Gründer, seit 2022</dd></div><div><dt>Macht am meisten Spaß</dt><dd>Die Arbeit mit Menschen</dd></div><div class="offen"><dt>Lieblingsbowl</dt><dd>fehlt noch</dd></div></dl></div></article>
+      <article class="steck"><img src="img/team-anna.webp" alt="Anna"><div><h3>Anna</h3><dl><div class="offen"><dt>Bei Pitbowl</dt><dd>fehlt noch</dd></div><div class="offen"><dt>Macht am meisten Spaß</dt><dd>fehlt noch</dd></div><div class="offen"><dt>Lieblingsbowl</dt><dd>fehlt noch</dd></div></dl></div></article>
+    </div>
+    <p class="notiz">Entwurf: Die offenen Felder füllt das Team noch selbst aus.</p>
+  </section>
+  <section class="band gruen"><div class="zwei">
+    <img class="foto" style="aspect-ratio:4/3" src="img/crew.webp" alt="Zwei aus der Crew an der Theke, auf dem Shirt steht good food is good mood" loading="lazy">
+    <div><h2>Wie es dazu kam</h2>
+      <p class="lead">2022 hat David Pitbowl gegründet. Er wollte in Sonthofen etwas verändern: Essen, das schnell geht, frisch ist und dir richtig guttut.</p>
+      <p class="lead">Daraus ist ein Café geworden und ein Catering, das immer weiter wächst. Der schönste Moment ist geblieben: wenn du deine Bowl bekommst und deine Augen leuchten.</p>
+      <div class="btns"><a class="btn" href="#menue">Zu den Bowls</a></div></div>
+  </div></section>
+  <section class="band creme">
+    <h2>Und woher kommt die Bowl?</h2>
+    <div class="zen">
+      <div><h3>Aus dem Zen-Kloster</h3><p>Beim Ōryōki essen Mönche gemeinsam und schweigend aus Schalen. Sie nehmen nur, was Körper und Geist wirklich brauchen.</p></div>
+      <div><h3>Was wir mitnehmen</h3><p>Kurz innehalten und bewusst genießen. Das klappt auch in der Mittagspause.</p></div>
+      <div><h3>Unser Mantra</h3><p>Tu dir etwas Gutes, dann fühlst du dich gut. Iss etwas Gutes, dann geht es dir gut.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- KONTAKT -->
+<div data-view="kontakt" hidden>
+  <section class="band gruen"><div class="zwei" style="align-items:start">
+    <div>
+      <h1>Schreib uns</h1>
+      <p class="lead">Fragen, Wünsche, Feedback? Ruf an oder schick uns eine Nachricht.</p>
+      <dl class="fakten">
+        <div><dt>Telefon</dt><dd><a class="tel" href="tel:+491719968149">0171 9968149</a></dd></div>
+        <div><dt>E-Mail</dt><dd><a href="mailto:info@pitbowl.de">info@pitbowl.de</a></dd></div>
+        <div><dt>Adresse</dt><dd>Hochstraße 7, 87527 Sonthofen<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Pitbowl%20Hochstra%C3%9Fe%207%2087527%20Sonthofen">Route planen</a></dd></div>
+        <div><dt>Catering</dt><dd><a href="https://www.pitbowl.de/config_catering">Zum Catering-Konfigurator</a></dd></div>
+      </dl>
+    </div>
+    <form class="nachricht" id="kontaktform">
+      <label for="k-mail">E-Mail<input class="feld" id="k-mail" type="email" autocomplete="email" required></label>
+      <label for="k-betreff">Betreff<input class="feld" id="k-betreff" type="text" required></label>
+      <label for="k-text">Deine Nachricht<textarea class="feld" id="k-text" required></textarea></label>
+      <label class="haken" for="k-ok"><input id="k-ok" type="checkbox" required><span>Ich habe die <a href="https://www.pitbowl.de/datenschutz">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu.</span></label>
+      <button class="btn">Absenden</button>
+      <p class="meldung" id="k-meldung" role="status" hidden>Das ist noch ein Entwurf, deine Nachricht wurde nicht verschickt. Schreib bis dahin an info@pitbowl.de.</p>
+    </form>
+  </div></section>
+  <section class="band creme"><img class="foto" style="aspect-ratio:16/8;object-position:50% 70%" src="img/laden.webp" alt="Die Theke im Pitbowl mit vorbereiteten Bowls" loading="lazy"></section>
+</div>
+
+<!-- WARENKORB -->
+<div data-view="warenkorb" hidden>
+  <section class="band creme" style="min-height:60vh">
+    <h1 style="margin-bottom:32px">Dein Warenkorb</h1>
+    <div id="korbliste"></div>
+  </section>
+</div>
+
+</main>
+
+<footer><div>
+  <div class="spalten">
+    <div><span class="wm" role="img" aria-label="Pitbowl"></span><span class="wm2" role="img" aria-label="Superfood Café"></span></div>
+    <div><h3>Kontakt</h3><ul><li>Hochstraße 7, 87527 Sonthofen</li><li><a href="tel:+491719968149">0171 9968149</a></li><li><a href="mailto:info@pitbowl.de">info@pitbowl.de</a></li><li><a href="https://www.instagram.com/pitbowl_sonthofen/">Instagram</a></li><li><a href="https://www.facebook.com/pitbowlsf">Facebook</a></li></ul></div>
+    <div><h3>Öffnungszeiten</h3>
+      <p class="zeit"><span>Mo bis Fr</span><span>11 bis 17 Uhr</span></p>
+      <p class="zeit"><span>Sa, Juni bis Oktober</span><span>11 bis 15 Uhr</span></p>
+      <p class="zeit"><span>Sa, November bis Mai</span><span>geschlossen</span></p>
+      <p class="zeit"><span>So</span><span>geschlossen</span></p></div>
+    <div><h3>Rechtliches</h3><ul><li><a href="https://www.pitbowl.de/impressum">Impressum</a></li><li><a href="https://www.pitbowl.de/datenschutz">Datenschutz</a></li><li><a href="https://www.pitbowl.de/agb">AGB</a></li><li><a href="https://www.pitbowl.de/documents/allergenliste.pdf">Allergenliste</a></li></ul></div>
+  </div>
+  <p class="fuss">Design-Entwurf von RosarotReality, nicht die offizielle Website. Die findest du auf <a href="https://www.pitbowl.de/">pitbowl.de</a>.</p>
+</div></footer>
+
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
